@@ -77,3 +77,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
 ## Licence
 
 [MIT](LICENSE)
+
+## Maintainer
+
+Conceived, specified and maintained by **Bipin Kumar** ([github.com/bipinkumar09](https://github.com/bipinkumar09)) at [Echelonx Ventures](https://github.com/echelonx-ventures).
